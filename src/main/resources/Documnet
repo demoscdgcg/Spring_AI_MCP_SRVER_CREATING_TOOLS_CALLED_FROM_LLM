@@ -1,0 +1,6 @@
+
+That url is used for MCP Incepter
+http://localhost:6274/?MCP_PROXY_AUTH_TOKEN=3736bad2929553911f6dee3c46b5ad79d588c39e9775bef3e0663b2f931a10cd
+
+To get that url u need to run one cmd
+npx @modelcontextprotocol/inspector
